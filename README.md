@@ -17,6 +17,22 @@ I'm learning how to work *with* AI models in practice: what they're good at, whe
 
 Notes, prompt experiments, and eval results go in [`research/`](research/).
 
+### 🧩 Claude Code mods I'm using
+
+Mods are Claude Code plugins that change Claude Code's own interface: bars above the prompt, side panes, slash commands. I use them so I can see **what Claude is doing, how far along it is, and what it costs** while it works.
+
+| Mod | What it does for me |
+| --- | --- |
+| **plan-progress** | Live progress bar of Claude's plan, with a sound when it needs me |
+| **where-am-i** | Always-visible recap: goal, current step, what's waiting on me, what's next |
+| **agent-radar** | One live line per running subagent, so none run out of sight |
+| **usage-meter** | 5-hour and 7-day plan usage plus session cost |
+| **effortless** | Auto-picks reasoning effort per prompt to save usage; tracks context and cache |
+| **filetree** | File tree pane that highlights the files Claude reads and edits |
+| **snake** | Snake to play while waiting on long tasks |
+
+Full write-up with sources and setup: [`research/notes/2026-12-01-claude-code-mods.md`](research/notes/2026-12-01-claude-code-mods.md)
+
 ---
 
 ## 🛠️ Projects

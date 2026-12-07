@@ -105,3 +105,7 @@ Plugin behavior is prompt-driven, so testing is scenario-based, run with the plu
 - A rebuttal or debate round between advisors.
 - User-configurable board makeup through settings (tuning is done by editing agent files).
 - Tracking verdict accuracy over time.
+
+## Approved deviation (2026-12-07)
+
+The cabinet skips database/framework choices that have a settled answer for the situation (e.g. "SQLite or Postgres for a class todo app") and answers directly. It convenes only when the choice is a genuine dilemma (hard to reverse, high stakes, real trade-offs). Approved by Luke: "Keep skipping them".

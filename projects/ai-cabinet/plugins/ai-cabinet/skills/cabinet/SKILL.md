@@ -52,8 +52,8 @@ When you do convene, first tell the user in one line: `Convening the cabinet: <r
 4. **Verdict.** Dispatch `ai-cabinet:chair` with the brief, then every advisor opinion verbatim. If any advisor failed or returned nothing, add the line `Missing advisors: <names>`.
 
 5. **Present.** Show the Chair's verdict to the user **verbatim**, with every section intact: the pros/cons table, agreed/disagreed, recommendation with confidence, and what would change this. Don't summarize or paraphrase it. Then carry on in line with it:
-   - **Coding task:** proceed with the recommended option unless the user objects.
-   - **Personal decision:** the verdict is the answer.
+   - **The decision came up while doing a task the user gave you** (you convened on your own mid-task): proceed with the recommended option unless the user objects.
+   - **The user asked the question** (coding or personal): the verdict is the answer. Stop and wait for the user's decision; don't start implementing the recommendation.
 
 6. **Save (opt-in only).** Save only when `--save` was given or the user asks for it afterwards. Write `decisions/YYYY-MM-DD-<topic-slug>.md` in the current working directory (create `decisions/` if missing) containing:
    - `# <question>` and the date;
